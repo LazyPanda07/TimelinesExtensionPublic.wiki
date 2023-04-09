@@ -58,3 +58,8 @@
 ![image](https://user-images.githubusercontent.com/40473939/230770392-cf292c06-b9c6-4abe-9970-fcdfc8ed094f.png)
 * Guid - Optional identifier for stopping curve
 * Timeline Guid - Timeline identifier for stopping
+
+## Stop Timeline
+![image](https://user-images.githubusercontent.com/40473939/230770694-e3fd765f-aad0-4b43-9f54-3b17cddef3e0.png)
+* Guid - Timeline identifier from play or reverse timeline functions
+* Return Value - Is Guid valid
